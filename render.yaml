@@ -1,0 +1,17 @@
+services:
+  - type: web
+    name: sciqb-telegram-bot
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: python -u notes_bot.py
+    healthCheckPath: /health
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.11.11
+      - key: TELEGRAM_BOT_TOKEN
+        sync: false
+      - key: TELEGRAM_STORAGE_CHANNEL
+        value: "-1003990872077"
+      - key: ADMIN_CHAT_IDS
+        value: "1446496928,5197990543"

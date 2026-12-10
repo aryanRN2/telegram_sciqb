@@ -1,0 +1,3170 @@
+{
+  "apamj11": [
+    "foundation course for applied arts-i",
+    "apamj11"
+  ],
+  "apamn11": [
+    "foundation course for applied arts-i (minor)",
+    "apamn11"
+  ],
+  "apase11": [
+    "fundamental of photography",
+    "apase11"
+  ],
+  "apamd11": [
+    "advertising design i",
+    "apamd11"
+  ],
+  "apamj21": [
+    "foundation course for applied arts ii",
+    "apamj21"
+  ],
+  "apamn21": [
+    "foundation course for applied arts-ii (minor)",
+    "apamn21"
+  ],
+  "apase21": [
+    "communication design",
+    "apase21"
+  ],
+  "apamd21": [
+    "advertising design ii",
+    "apamd21"
+  ],
+  "apamj31": [
+    "history of visual arts & design-iii",
+    "apamj31"
+  ],
+  "apamj32": [
+    "material & method-i",
+    "apamj32"
+  ],
+  "apamj33": [
+    "corporate identity design",
+    "apamj33"
+  ],
+  "apamj34": [
+    "study & drawing",
+    "apamj34"
+  ],
+  "apamv31": [
+    "logo design",
+    "apamv31"
+  ],
+  "apase31": [
+    "computer graphics",
+    "apase31"
+  ],
+  "apamd31": [
+    "advertising design iii",
+    "apamd31"
+  ],
+  "apamj41": [
+    "history of visual arts & design-iv",
+    "apamj41"
+  ],
+  "apamj42": [
+    "material & method-ii",
+    "apamj42"
+  ],
+  "apamj43": [
+    "new media advertising",
+    "apamj43"
+  ],
+  "apamj44": [
+    "study & illustration",
+    "apamj44"
+  ],
+  "apamj45": [
+    "advertising photography",
+    "apamj45"
+  ],
+  "apamn41": [
+    "study & illustration (minor)",
+    "apamn41"
+  ],
+  "apamj51": [
+    "history of visual arts & design-v",
+    "apamj51"
+  ],
+  "apamj52": [
+    "material & method-iii",
+    "apamj52"
+  ],
+  "apamj53": [
+    "interface design ux, ui, ai",
+    "apamj53"
+  ],
+  "apamj54": [
+    "animation/illustration",
+    "apamj54"
+  ],
+  "apamj55": [
+    "audio-visual commercial (story boarding)",
+    "apamj55"
+  ],
+  "apamv51": [
+    "poster design",
+    "apamv51"
+  ],
+  "apain51": [
+    "internship",
+    "apain51"
+  ],
+  "apamj61": [
+    "history of visual arts & design-vi",
+    "apamj61"
+  ],
+  "apamj62": [
+    "material & method-iv",
+    "apamj62"
+  ],
+  "apamj63": [
+    "promotional advertising",
+    "apamj63"
+  ],
+  "apamj64": [
+    "design reproduction-1",
+    "apamj64"
+  ],
+  "apamj65": [
+    "audio video advertising",
+    "apamj65"
+  ],
+  "apamv61": [
+    "basic photography",
+    "apamv61"
+  ],
+  "apamj71": [
+    "history of visual arts & design-vii",
+    "apamj71"
+  ],
+  "apamj72": [
+    "material & method-v",
+    "apamj72"
+  ],
+  "apamj73": [
+    "advertising campaign design",
+    "apamj73"
+  ],
+  "apamj74": [
+    "book design & illustration",
+    "apamj74"
+  ],
+  "apamj75": [
+    "design reproduction-2",
+    "apamj75"
+  ],
+  "apamj81": [
+    "history of visual arts & design-viii",
+    "apamj81"
+  ],
+  "apamj82": [
+    "material & method-vi",
+    "apamj82"
+  ],
+  "apamj83": [
+    "packaging design",
+    "apamj83"
+  ],
+  "apamj84": [
+    "photography",
+    "apamj84"
+  ],
+  "apamj85": [
+    "portfolio design",
+    "apamj85"
+  ],
+  "botmd11": [
+    "elements of ecology",
+    "botmd11"
+  ],
+  "botmd12": [
+    "lab work based on paper botmd11",
+    "botmd12"
+  ],
+  "botmj11": [
+    "cryptogams",
+    "botmj11"
+  ],
+  "botmj12": [
+    "lab work based on paper botmj11",
+    "botmj12"
+  ],
+  "botmn11": [
+    "cryptogams",
+    "botmn11"
+  ],
+  "botmn12": [
+    "lab work based on paper botmn11",
+    "botmn12"
+  ],
+  "botse11": [
+    "waste management",
+    "botse11"
+  ],
+  "botse12": [
+    "lab work based on paper botse11",
+    "botse12"
+  ],
+  "botmd21": [
+    "herbal medicine",
+    "botmd21"
+  ],
+  "botmd22": [
+    "lab work based on paper botmd21",
+    "botmd22"
+  ],
+  "botmj21": [
+    "general microbiology",
+    "botmj21"
+  ],
+  "botmj22": [
+    "lab work based on paper botmj21",
+    "botmj22"
+  ],
+  "botmn21": [
+    "general microbiology",
+    "botmn21"
+  ],
+  "botmn22": [
+    "lab work based on paper botmn21",
+    "botmn22"
+  ],
+  "botse21": [
+    "preservation and management of microbial resource",
+    "botse21"
+  ],
+  "botse22": [
+    "lab work based on paperbotse21",
+    "botse22"
+  ],
+  "botmd31": [
+    "industrial microbiology",
+    "botmd31"
+  ],
+  "botmd32": [
+    "lab work based on paper botmd31",
+    "botmd32"
+  ],
+  "botmj31": [
+    "cytology and genetics",
+    "botmj31"
+  ],
+  "botmj32": [
+    "lab work based on paper botmj31",
+    "botmj32"
+  ],
+  "botmj33": [
+    "plant anatomy and embryology",
+    "botmj33"
+  ],
+  "botmj34": [
+    "lab work based on paper botmj33",
+    "botmj34"
+  ],
+  "botmv31": [
+    "mushroom cultivation",
+    "botmv31"
+  ],
+  "botmv32": [
+    "lab work based on paper botmv31",
+    "botmv32"
+  ],
+  "botse31": [
+    "ethnobotany",
+    "botse31"
+  ],
+  "botse32": [
+    "lab work based on paper botse31",
+    "botse32"
+  ],
+  "botmj41": [
+    "angiosperm taxonomy",
+    "botmj41"
+  ],
+  "botmj42": [
+    "lab work based on paper botmj41",
+    "botmj42"
+  ],
+  "botmj43": [
+    "gymnosperm and paleobotany",
+    "botmj43"
+  ],
+  "botmj44": [
+    "lab work based on paper botmj43",
+    "botmj44"
+  ],
+  "botmj45": [
+    "plant ecology",
+    "botmj45"
+  ],
+  "botmj46": [
+    "lab work based on paper botmj45",
+    "botmj46"
+  ],
+  "botmj47": [
+    "microbial resource",
+    "botmj47"
+  ],
+  "botmj48": [
+    "lab work based on paper botmj47",
+    "botmj48"
+  ],
+  "botmn41": [
+    "angiosperm taxonomy",
+    "botmn41"
+  ],
+  "botmn42": [
+    "lab work based on paper botmn41",
+    "botmn42"
+  ],
+  "botmn43": [
+    "gymnosperm and paleobotany",
+    "botmn43"
+  ],
+  "botmn44": [
+    "lab work based on paper botmn43",
+    "botmn44"
+  ],
+  "botmn45": [
+    "lab work based on",
+    "botmn45"
+  ],
+  "botmn46": [
+    "lab work based on paper botmn45",
+    "botmn46"
+  ],
+  "botin51": [
+    "internship to be done during vacation",
+    "botin51"
+  ],
+  "botmj51": [
+    "plant physiology",
+    "botmj51"
+  ],
+  "botmj52": [
+    "lab work based on paper botmj51",
+    "botmj52"
+  ],
+  "botmj53": [
+    "plant pathology",
+    "botmj53"
+  ],
+  "botmj54": [
+    "lab work based on paper botmj53",
+    "botmj54"
+  ],
+  "botmj55": [
+    "recombinant dna technology",
+    "botmj55"
+  ],
+  "botmj56": [
+    "lab work based on paper botmj55",
+    "botmj56"
+  ],
+  "botmj57": [
+    "plant and microbial techniques",
+    "botmj57"
+  ],
+  "botmj58": [
+    "lab work based on paper botmj57",
+    "botmj58"
+  ],
+  "botmv51": [
+    "herbarium preparation and preservation",
+    "botmv51"
+  ],
+  "botmv52": [
+    "lab work based on paper botmv51",
+    "botmv52"
+  ],
+  "botmj61": [
+    "comparative cryptogams",
+    "botmj61"
+  ],
+  "botmj62": [
+    "lab work based on paper botmj61",
+    "botmj62"
+  ],
+  "botmj63": [
+    "comparative phanerogams",
+    "botmj63"
+  ],
+  "botmj64": [
+    "lab work based on paper botmj63",
+    "botmj64"
+  ],
+  "botmj65": [
+    "biodiversity and biostatistics",
+    "botmj65"
+  ],
+  "botmj66": [
+    "lab work based on paper botmj65",
+    "botmj66"
+  ],
+  "botmj67": [
+    "cytogenetics and evolutionary processes",
+    "botmj67"
+  ],
+  "botmj68": [
+    "lab work based on paper botmj67",
+    "botmj68"
+  ],
+  "botmv61": [
+    "plant micropropagation",
+    "botmv61"
+  ],
+  "botmv62": [
+    "lab work based on paper botmv61",
+    "botmv62"
+  ],
+  "botmj71": [
+    "plant biochemistry and molecular biology",
+    "botmj71"
+  ],
+  "botmj71r": [
+    "plant biochemistry and molecular biology",
+    "botmj71r"
+  ],
+  "botmj72": [
+    "lab work based on paper botmj71",
+    "botmj72"
+  ],
+  "botmj72r": [
+    "lab work based on paper botmj71r",
+    "botmj72r"
+  ],
+  "botmj73": [
+    "plant biotechnology and genetic engineering",
+    "botmj73"
+  ],
+  "botmj73r": [
+    "plant biotechnology and genetic engineering",
+    "botmj73r"
+  ],
+  "botmj74": [
+    "lab work based on paper botmj73",
+    "botmj74"
+  ],
+  "botmj74r": [
+    "lab work based on paper botmj73r",
+    "botmj74r"
+  ],
+  "botmj75": [
+    "field excursion",
+    "botmj75"
+  ],
+  "botmj75r": [
+    "ecosystem dynamics",
+    "botmj75r"
+  ],
+  "botmj76": [
+    "photoecophysiology",
+    "botmj76"
+  ],
+  "botmj76r": [
+    "lab work based on paper botmj75r",
+    "botmj76r"
+  ],
+  "botmj77": [
+    "lab work based on paper botmj76",
+    "botmj77"
+  ],
+  "botmj77r": [
+    "field excursion",
+    "botmj77r"
+  ],
+  "botmj78": [
+    "research methodology",
+    "botmj78"
+  ],
+  "botmj78r": [
+    "research methodology",
+    "botmj78r"
+  ],
+  "botmn71": [
+    "plant biochemistry and molecular biology",
+    "botmn71"
+  ],
+  "botmn71r": [
+    "plant biochemistry and molecular biology",
+    "botmn71r"
+  ],
+  "botmn72": [
+    "lab work based on paper botmn71",
+    "botmn72"
+  ],
+  "botmn72r": [
+    "lab work based on paper botmn71r",
+    "botmn72r"
+  ],
+  "botmn73": [
+    "plant biotechnology and genetic engineering",
+    "botmn73"
+  ],
+  "botmn73r": [
+    "plant biotechnology and genetic engineering",
+    "botmn73r"
+  ],
+  "botmn74": [
+    "lab work based on paper botmn73",
+    "botmn74"
+  ],
+  "botmn74r": [
+    "lab work based on paper botmn73r",
+    "botmn74r"
+  ],
+  "botmn75r": [
+    "lab work based on paper",
+    "botmn75r"
+  ],
+  "botmn76": [
+    "lab work based on paper botmn71",
+    "botmn76"
+  ],
+  "botmn76r": [
+    "lab work based on paper botmn75r",
+    "botmn76r"
+  ],
+  "botmn77": [
+    "lab work based on paper botmn76",
+    "botmn77"
+  ],
+  "botds81r": [
+    "dissertation",
+    "botds81r"
+  ],
+  "botmj81": [
+    "microbiology",
+    "botmj81"
+  ],
+  "botmj82": [
+    "lab work based on paper botmj81",
+    "botmj82"
+  ],
+  "botmj82r": [
+    "aquatic ecology",
+    "botmj82r"
+  ],
+  "botmj83": [
+    "stress biology",
+    "botmj83"
+  ],
+  "botmj83r": [
+    "lab work based on paper botmj82r",
+    "botmj83r"
+  ],
+  "botmj84": [
+    "lab work based on paper botmj83",
+    "botmj84"
+  ],
+  "botmj85": [
+    "ecology, environmental pollution and toxicology",
+    "botmj85"
+  ],
+  "botmj86": [
+    "lab work based on paper botmj85",
+    "botmj86"
+  ],
+  "botmj87": [
+    "plant diseases and protection",
+    "botmj87"
+  ],
+  "botmj88": [
+    "lab work based on paper botmj87",
+    "botmj88"
+  ],
+  "botmn81": [
+    "microbiology",
+    "botmn81"
+  ],
+  "botmn82": [
+    "lab work based on paper botmn81",
+    "botmn82"
+  ],
+  "botmn83": [
+    "stress biology",
+    "botmn83"
+  ],
+  "botmn84": [
+    "lab work based on paper botmn83",
+    "botmn84"
+  ],
+  "botmn84r": [
+    "aquatic ecology",
+    "botmn84r"
+  ],
+  "botmn85": [
+    "ecology,pollution and toxicology",
+    "botmn85"
+  ],
+  "botmn85r": [
+    "lab work based on paper botmn84r",
+    "botmn85r"
+  ],
+  "botmn86": [
+    "lab work based on paper botmn85",
+    "botmn86"
+  ],
+  "botmn87": [
+    "plant diseases and protection",
+    "botmn87"
+  ],
+  "botmn88": [
+    "lab work based on paper botmn87",
+    "botmn88"
+  ],
+  "chemd11": [
+    "basic principles of chemistry and its applications in daily life",
+    "chemd11"
+  ],
+  "chemj11": [
+    "basic concepts of chemistry-i",
+    "chemj11"
+  ],
+  "chemj12": [
+    "lab work-i",
+    "chemj12"
+  ],
+  "chemn11": [
+    "basic concepts of chemistry-i",
+    "chemn11"
+  ],
+  "chemn12": [
+    "lab work-i",
+    "chemn12"
+  ],
+  "chese11": [
+    "quality control in chemical analysis",
+    "chese11"
+  ],
+  "chemd21": [
+    "energy & metallurgy",
+    "chemd21"
+  ],
+  "chemj21": [
+    "basic concepts of chemistry-ii",
+    "chemj21"
+  ],
+  "chemj22": [
+    "lab work-ii",
+    "chemj22"
+  ],
+  "chemn21": [
+    "basic concepts of chemistry-ii",
+    "chemn21"
+  ],
+  "chemn22": [
+    "lab work-ii",
+    "chemn22"
+  ],
+  "chese21": [
+    "instrumentation in chemical industry",
+    "chese21"
+  ],
+  "chemd31": [
+    "environmental chemistry",
+    "chemd31"
+  ],
+  "chemj31": [
+    "inorganic chemistry-i",
+    "chemj31",
+    "inorganic chemistry",
+    "chemistry sem 3"
+  ],
+  "chemj32": [
+    "organic chemistry-i",
+    "chemj32"
+  ],
+  "chemj33": [
+    "physical chemistry-i",
+    "chemj33"
+  ],
+  "chemj34": [
+    "qualitative analysis and thermochemistry",
+    "chemj34"
+  ],
+  "chemv31": [
+    "industrial chemistry -i",
+    "chemv31"
+  ],
+  "chemv32": [
+    "industrial chemistry lab work –i",
+    "chemv32"
+  ],
+  "chese31": [
+    "synthetic methodologies",
+    "chese31"
+  ],
+  "chemj41": [
+    "inorganic chemistry-ii",
+    "chemj41"
+  ],
+  "chemj42": [
+    "organic chemistry-ii",
+    "chemj42"
+  ],
+  "chemj43": [
+    "physical chemistry-ii",
+    "chemj43"
+  ],
+  "chemj44": [
+    "techniques in chemistry",
+    "chemj44"
+  ],
+  "chemj45": [
+    "physical chemistry lab work",
+    "chemj45"
+  ],
+  "chemj46": [
+    "organic, inorganic chemistry lab work",
+    "chemj46"
+  ],
+  "chemn41": [
+    "physical chemistry-ii",
+    "chemn41"
+  ],
+  "chemn42": [
+    "techniques in chemistry",
+    "chemn42"
+  ],
+  "chemj51": [
+    "analytical chemistry-i",
+    "chemj51"
+  ],
+  "chemj52": [
+    "inorganic chemistry-iii",
+    "chemj52"
+  ],
+  "chemj53": [
+    "organic chemistry-iii",
+    "chemj53"
+  ],
+  "chemj54": [
+    "physical chemistry-iii",
+    "chemj54"
+  ],
+  "chemj55": [
+    "physical chemistry lab work",
+    "chemj55"
+  ],
+  "chemj56": [
+    "systematic organic analysis",
+    "chemj56"
+  ],
+  "chemv51": [
+    "food adulteration & detection",
+    "chemv51"
+  ],
+  "chemv52": [
+    "food adulteration & detection lab work",
+    "chemv52"
+  ],
+  "chemj61": [
+    "analytical chemistry-ii",
+    "chemj61"
+  ],
+  "chemj62": [
+    "inorganic chemistry-iv",
+    "chemj62"
+  ],
+  "chemj63": [
+    "organic chemistry-iv",
+    "chemj63"
+  ],
+  "chemj64": [
+    "physical chemistry-iv",
+    "chemj64"
+  ],
+  "chemj65": [
+    "physical chemistry lab work",
+    "chemj65"
+  ],
+  "chemj66": [
+    "quantitative inorganic analysis",
+    "chemj66"
+  ],
+  "chemj67": [
+    "organic chemistry lab work",
+    "chemj67"
+  ],
+  "chemv61": [
+    "industrial chemistry -ii",
+    "chemv61"
+  ],
+  "chemv62": [
+    "industrial chemistry lab work -ii",
+    "chemv62"
+  ],
+  "chem74": [
+    "physical chemistry-v",
+    "chem74"
+  ],
+  "chemj71": [
+    "analytical chemistry-iii",
+    "chemj71"
+  ],
+  "chemj72": [
+    "inorganic chemistry-v",
+    "chemj72"
+  ],
+  "chemj73": [
+    "organic chemistry-v",
+    "chemj73"
+  ],
+  "chemj75": [
+    "material chemistry",
+    "chemj75"
+  ],
+  "chemj76": [
+    "physical chemistry lab work",
+    "chemj76"
+  ],
+  "chemj77": [
+    "inorganic chemistry lab work",
+    "chemj77"
+  ],
+  "chemj78": [
+    "organic chemistry lab work",
+    "chemj78"
+  ],
+  "chemn71": [
+    "analytical chemistry-iii",
+    "chemn71"
+  ],
+  "chemn72": [
+    "inorganic chemistry-v",
+    "chemn72"
+  ],
+  "chemj81": [
+    "analytical chemistry-iv",
+    "chemj81"
+  ],
+  "chemj82": [
+    "inorganic chemistry-vi",
+    "chemj82"
+  ],
+  "chemj83": [
+    "organic chemistry-vi",
+    "chemj83"
+  ],
+  "chemj84": [
+    "physical chemistry-vi",
+    "chemj84"
+  ],
+  "chemj85": [
+    "advanced spectroscopy",
+    "chemj85"
+  ],
+  "chemj86": [
+    "physical chemistry lab work",
+    "chemj86"
+  ],
+  "chemj87": [
+    "inorganic chemistry lab work",
+    "chemj87"
+  ],
+  "chemj88": [
+    "organic chemistry lab work",
+    "chemj88"
+  ],
+  "chemn81": [
+    "organic chemistry-vi",
+    "chemn81"
+  ],
+  "chemn82": [
+    "phys. chem-vi",
+    "chemn82"
+  ],
+  "cscmd11": [
+    "fundamentals of computing",
+    "cscmd11"
+  ],
+  "cscmj11": [
+    "introduction to programming using c",
+    "cscmj11"
+  ],
+  "cscse11": [
+    "web designing*",
+    "cscse11"
+  ],
+  "cscmd21": [
+    "introduction to information technology",
+    "cscmd21"
+  ],
+  "cscmj21": [
+    "data structures and algorithms",
+    "cscmj21"
+  ],
+  "cscse21": [
+    "mobile application development*",
+    "cscse21"
+  ],
+  "cscmd31": [
+    "introduction to cyber security",
+    "cscmd31"
+  ],
+  "cscmj31": [
+    "digital logic and circuit design",
+    "cscmj31"
+  ],
+  "cscmj33": [
+    "object oriented programming",
+    "cscmj33"
+  ],
+  "cscmv31": [
+    "it tools and applications",
+    "cscmv31"
+  ],
+  "cscse31": [
+    "python programming*",
+    "cscse31"
+  ],
+  "cscmj41": [
+    "mathematics for computer science",
+    "cscmj41"
+  ],
+  "cscmj42": [
+    "database management system",
+    "cscmj42"
+  ],
+  "cscmj44": [
+    "object oriented programming",
+    "cscmj44"
+  ],
+  "cscmj45": [
+    "numerical computing",
+    "cscmj45"
+  ],
+  "cscin51": [
+    "internship",
+    "cscin51"
+  ],
+  "cscmj51": [
+    "operating system concepts",
+    "cscmj51",
+    "operating system",
+    "os sem 5"
+  ],
+  "cscmj53": [
+    "design and analysis of algorithms",
+    "cscmj53"
+  ],
+  "cscmj55": [
+    "theory of computation",
+    "cscmj55",
+    "toc",
+    "automata"
+  ],
+  "cscmj56": [
+    "swayam course",
+    "cscmj56"
+  ],
+  "cscmv51": [
+    "introduction to multimedia",
+    "cscmv51"
+  ],
+  "cscmj61": [
+    "software engineering",
+    "cscmj61"
+  ],
+  "cscmj62": [
+    "compiler design",
+    "cscmj62"
+  ],
+  "cscmj64": [
+    "computer networks",
+    "cscmj64"
+  ],
+  "cscmj66": [
+    "artificial intelligence",
+    "cscmj66"
+  ],
+  "cscmv61": [
+    "data analysis and visualization",
+    "cscmv61"
+  ],
+  "cscmj71": [
+    "machine learning",
+    "cscmj71"
+  ],
+  "cscmj73": [
+    "research methodology",
+    "cscmj73"
+  ],
+  "cscmj75": [
+    "operations research & practical",
+    "cscmj75"
+  ],
+  "cscmj76": [
+    "cloud computing & practical",
+    "cscmj76"
+  ],
+  "cscmj77": [
+    "soft computing & practical",
+    "cscmj77"
+  ],
+  "cscmj78": [
+    "network security and cryptography & practical",
+    "cscmj78"
+  ],
+  "cscmj79": [
+    "heuristics & metaheuristics & practical",
+    "cscmj79"
+  ],
+  "cscmj81": [
+    "deep learning",
+    "cscmj81"
+  ],
+  "cscmj810": [
+    "big data analytics",
+    "cscmj810"
+  ],
+  "cscmj811": [
+    "quantum computing",
+    "cscmj811"
+  ],
+  "cscmj812": [
+    "swayam course",
+    "cscmj812"
+  ],
+  "cscmj82": [
+    "internet of things",
+    "cscmj82"
+  ],
+  "cscmj83": [
+    "blockchain technology",
+    "cscmj83"
+  ],
+  "cscmj84": [
+    "information retrieval",
+    "cscmj84"
+  ],
+  "cscmj85": [
+    "statistical pattern recognition",
+    "cscmj85"
+  ],
+  "cscmj86": [
+    "image analysis and computer vision",
+    "cscmj86"
+  ],
+  "cscmj87": [
+    "natural language processing",
+    "cscmj87"
+  ],
+  "cscmj88": [
+    "data compression",
+    "cscmj88"
+  ],
+  "cscmj89": [
+    "mobile adhoc networks",
+    "cscmj89"
+  ],
+  "ecomj11": [
+    "introductory microeconomics",
+    "ecomj11"
+  ],
+  "ecomn11": [
+    "introductory microeconomics (minor)",
+    "ecomn11"
+  ],
+  "ecomd11": [
+    "understanding economic development",
+    "ecomd11"
+  ],
+  "ecose11": [
+    "data analysis using excel",
+    "ecose11"
+  ],
+  "ecomj21": [
+    "introductory macroeconomics",
+    "ecomj21"
+  ],
+  "ecomd21": [
+    "indian economic development",
+    "ecomd21"
+  ],
+  "ecose21": [
+    "statistical analysis using r software",
+    "ecose21"
+  ],
+  "ecomj31": [
+    "quantitative methods-i",
+    "ecomj31"
+  ],
+  "ecomj32": [
+    "indian economy",
+    "ecomj32"
+  ],
+  "ecomv31": [
+    "financial market",
+    "ecomv31"
+  ],
+  "ecose31": [
+    "analyzing qualitative and quantitative data",
+    "ecose31"
+  ],
+  "ecomj41": [
+    "intermediate microeconomics",
+    "ecomj41"
+  ],
+  "ecomj42": [
+    "intermediate macroeconomics",
+    "ecomj42"
+  ],
+  "ecomj43": [
+    "statistical methods-i",
+    "ecomj43"
+  ],
+  "ecomj44": [
+    "quantitative methods-ii",
+    "ecomj44"
+  ],
+  "ecomj51": [
+    "advance microeconomics",
+    "ecomj51"
+  ],
+  "ecomj52": [
+    "money, banking and financial market",
+    "ecomj52"
+  ],
+  "ecomj53": [
+    "statistical methods-ii",
+    "ecomj53"
+  ],
+  "ecomj54": [
+    "history of economic thought",
+    "ecomj54"
+  ],
+  "ecomv51": [
+    "environmental impact assessment",
+    "ecomv51"
+  ],
+  "ecomj61": [
+    "advance macroeconomics",
+    "ecomj61"
+  ],
+  "ecomj62": [
+    "development economics",
+    "ecomj62"
+  ],
+  "ecomj63": [
+    "public economics",
+    "ecomj63"
+  ],
+  "ecomj64": [
+    "basic econometrics",
+    "ecomj64"
+  ],
+  "ecomv61": [
+    "survey methods and project evaluation",
+    "ecomv61"
+  ],
+  "ecomj71": [
+    "research methods",
+    "ecomj71"
+  ],
+  "ecomj72": [
+    "advance econometrics",
+    "ecomj72"
+  ],
+  "ecomj73": [
+    "advance econometrics-i (elective)",
+    "ecomj73"
+  ],
+  "ecomj78": [
+    "agriculture economics-i (elective)",
+    "ecomj78"
+  ],
+  "ecomj81": [
+    "international economics",
+    "ecomj81"
+  ],
+  "ecomj82": [
+    "environmental economics",
+    "ecomj82"
+  ],
+  "ecods81": [
+    "dissertation",
+    "ecods81"
+  ],
+  "engmj11": [
+    "short story",
+    "engmj11"
+  ],
+  "engmn11": [
+    "short story (minor)",
+    "engmn11"
+  ],
+  "engmd11": [
+    "literature and popular culture",
+    "engmd11"
+  ],
+  "engae11": [
+    "writing skills",
+    "engae11"
+  ],
+  "engse11": [
+    "elementary communication skills in english",
+    "engse11"
+  ],
+  "engmj21": [
+    "essay",
+    "engmj21"
+  ],
+  "engae21": [
+    "listening and speaking skills",
+    "engae21"
+  ],
+  "engse21": [
+    "intermediate communication skills in english",
+    "engse21"
+  ],
+  "engmj31": [
+    "poetry-i",
+    "engmj31"
+  ],
+  "engmj32": [
+    "drama i",
+    "engmj32"
+  ],
+  "engmd31": [
+    "fantasy and science fiction",
+    "engmd31"
+  ],
+  "engmj41": [
+    "poetry-ii",
+    "engmj41"
+  ],
+  "engmj42": [
+    "drama-ii",
+    "engmj42"
+  ],
+  "engmj43": [
+    "fiction-i",
+    "engmj43"
+  ],
+  "engmj44": [
+    "literary terms and practical criticism",
+    "engmj44"
+  ],
+  "engmj51": [
+    "history of english literature i",
+    "engmj51"
+  ],
+  "engmj52": [
+    "indian english literature- i",
+    "engmj52"
+  ],
+  "engmj53": [
+    "american literature i",
+    "engmj53"
+  ],
+  "engmj54": [
+    "fiction-ii",
+    "engmj54"
+  ],
+  "engmj61": [
+    "history of english literature ii",
+    "engmj61"
+  ],
+  "engmj62": [
+    "indian english literature ii",
+    "engmj62"
+  ],
+  "engmj63": [
+    "american literature ii",
+    "engmj63"
+  ],
+  "engmj64": [
+    "linguistics and elt",
+    "engmj64"
+  ],
+  "engmj71": [
+    "literary criticism and theory i",
+    "engmj71"
+  ],
+  "engmj72": [
+    "european literature",
+    "engmj72"
+  ],
+  "engmj74": [
+    "new literatures in english",
+    "engmj74"
+  ],
+  "engmj81": [
+    "cultural studies",
+    "engmj81"
+  ],
+  "engmj82": [
+    "literary criticism and theory ii",
+    "engmj82"
+  ],
+  "ggrmd11": [
+    "introduction to earth system",
+    "ggrmd11"
+  ],
+  "ggrmj11": [
+    "physical geography",
+    "ggrmj11"
+  ],
+  "ggrmj12": [
+    "map reading and interpretation",
+    "ggrmj12"
+  ],
+  "ggrmn11": [
+    "physical geography",
+    "ggrmn11"
+  ],
+  "ggrmn12": [
+    "map reading and interpretation",
+    "ggrmn12"
+  ],
+  "ggrse11": [
+    "man and environment",
+    "ggrse11"
+  ],
+  "ggrmd21": [
+    "environmental ethics and sustainability",
+    "ggrmd21"
+  ],
+  "ggrmj21": [
+    "human geography",
+    "ggrmj21"
+  ],
+  "ggrmj22": [
+    "map projection and weather map",
+    "ggrmj22"
+  ],
+  "ggrmn21": [
+    "human geography",
+    "ggrmn21"
+  ],
+  "ggrmn22": [
+    "map projection and weather map",
+    "ggrmn22"
+  ],
+  "ggrse21": [
+    "basics of remote sensing",
+    "ggrse21"
+  ],
+  "ggrmd31": [
+    "global environmental challenges",
+    "ggrmd31"
+  ],
+  "ggrmj31": [
+    "economic geography",
+    "ggrmj31"
+  ],
+  "ggrmj32": [
+    "surveying",
+    "ggrmj32"
+  ],
+  "ggrmj33": [
+    "geography of india",
+    "ggrmj33"
+  ],
+  "ggrmv31": [
+    "basics of geographical information system",
+    "ggrmv31"
+  ],
+  "ggrse31": [
+    "geography of tourism",
+    "ggrse31"
+  ],
+  "ggrmj41": [
+    "evolution of geographical thought",
+    "ggrmj41"
+  ],
+  "ggrmj42": [
+    "environmental geography",
+    "ggrmj42"
+  ],
+  "ggrmj43": [
+    "geomorphology",
+    "ggrmj43"
+  ],
+  "ggrmj44": [
+    "advanced map projection and geological map",
+    "ggrmj44"
+  ],
+  "ggrin51": [
+    "internship1",
+    "ggrin51"
+  ],
+  "ggrmj51": [
+    "climatology",
+    "ggrmj51"
+  ],
+  "ggrmj52": [
+    "world regional geography",
+    "ggrmj52"
+  ],
+  "ggrmj53": [
+    "population geography",
+    "ggrmj53"
+  ],
+  "ggrmj54": [
+    "cartographic techniques",
+    "ggrmj54"
+  ],
+  "ggrmv51": [
+    "hazards & disaster risk reduction",
+    "ggrmv51"
+  ],
+  "ggrmj61": [
+    "advanced remote sensing and geographical information system",
+    "ggrmj61"
+  ],
+  "ggrmj62": [
+    "oceanography",
+    "ggrmj62"
+  ],
+  "ggrmj63": [
+    "remote sensing and geographical information systemtechniques",
+    "ggrmj63"
+  ],
+  "ggrmj64": [
+    "quantitative methods in geography",
+    "ggrmj64"
+  ],
+  "ggrmj65a": [
+    "hydrology",
+    "ggrmj65a"
+  ],
+  "ggrmj65b": [
+    "geography of settlement",
+    "ggrmj65b"
+  ],
+  "ggrmj65c": [
+    "resource geography",
+    "ggrmj65c"
+  ],
+  "ggrmj65d": [
+    "social geography",
+    "ggrmj65d"
+  ],
+  "ggrmj65e": [
+    "cultural geography",
+    "ggrmj65e"
+  ],
+  "ggrmv61": [
+    "geography of health and well being",
+    "ggrmv61"
+  ],
+  "ggrin71": [
+    "internship2",
+    "ggrin71"
+  ],
+  "ggrmj71": [
+    "research methodology",
+    "ggrmj71"
+  ],
+  "ggrmj72": [
+    "environmental studies",
+    "ggrmj72"
+  ],
+  "ggrmj73": [
+    "geographical field training and report writing",
+    "ggrmj73"
+  ],
+  "ggrmj74a": [
+    "advanced geographical thought",
+    "ggrmj74a"
+  ],
+  "ggrmj74b": [
+    "advances in population studies",
+    "ggrmj74b"
+  ],
+  "ggrmj74c": [
+    "urban geography",
+    "ggrmj74c"
+  ],
+  "ggrmj74d": [
+    "regional planning",
+    "ggrmj74d"
+  ],
+  "ggrmj74e": [
+    "advanced geographical information system",
+    "ggrmj74e"
+  ],
+  "ggrmj74f": [
+    "rural and urban planning",
+    "ggrmj74f"
+  ],
+  "ggrmj74g": [
+    "geography of migration and diaspora",
+    "ggrmj74g"
+  ],
+  "ggrmn71": [
+    "research methodology",
+    "ggrmn71"
+  ],
+  "ggrmj81": [
+    "advanced surveying",
+    "ggrmj81"
+  ],
+  "ggrmj82": [
+    "environmental quality analysis",
+    "ggrmj82"
+  ],
+  "ggrmj83a": [
+    "biogeography",
+    "ggrmj83a"
+  ],
+  "ggrmj83b": [
+    "advanced remote sensing",
+    "ggrmj83b"
+  ],
+  "ggrmj83c": [
+    "advances in urban planning",
+    "ggrmj83c"
+  ],
+  "ggrmj83d": [
+    "industrial geography",
+    "ggrmj83d"
+  ],
+  "ggrmj83e": [
+    "gender geography",
+    "ggrmj83e"
+  ],
+  "ggrmj83f": [
+    "agriculture geography",
+    "ggrmj83f"
+  ],
+  "ggrmj83g": [
+    "environmental hazards and disaster risk reduction",
+    "ggrmj83g"
+  ],
+  "ggrmj83h": [
+    "ecotourism & geoheritage",
+    "ggrmj83h"
+  ],
+  "ggrmj83i": [
+    "fluvial geomorphology",
+    "ggrmj83i"
+  ],
+  "ggrmn81": [
+    "advanced surveying",
+    "ggrmn81"
+  ],
+  "ggrmn82": [
+    "environmental quality analysis",
+    "ggrmn82"
+  ],
+  "esmd11": [
+    "evolving earth",
+    "esmd11"
+  ],
+  "esmj11": [
+    "elements of earth sciences",
+    "esmj11",
+    "physical geology",
+    "earth's origin",
+    "esmn11",
+    "geology minor sem 1",
+    "surya dubey"
+  ],
+  "esmj12": [
+    "practical connected with esmj11",
+    "esmj12"
+  ],
+  "esse11": [
+    "smartphone geosciences",
+    "esse11"
+  ],
+  "esse12": [
+    "practical connected with esse11",
+    "esse12"
+  ],
+  "esmd21": [
+    "earth, environment and society",
+    "esmd21"
+  ],
+  "esmj21": [
+    "minerals and earth material",
+    "descriptive mineralogy",
+    "earth science",
+    "esmj21"
+  ],
+  "esmj22": [
+    "practical connected with esmj21",
+    "esmj22"
+  ],
+  "esse21": [
+    "gemology",
+    "esse21"
+  ],
+  "esse22": [
+    "practical connected with esse21",
+    "esse22"
+  ],
+  "esmd31": [
+    "rocks, minerals and fossils",
+    "esmd31"
+  ],
+  "esmj31": [
+    "physical geology",
+    "esmj31"
+  ],
+  "esmj32": [
+    "elementary structural geology",
+    "esmj32"
+  ],
+  "esmj33": [
+    "practical connected with esmj31",
+    "esmj33"
+  ],
+  "esmj34": [
+    "practical connected with esmj32",
+    "esmj34"
+  ],
+  "esmv31": [
+    "minerals and earth material*",
+    "esmv31",
+    "medical geology",
+    "geopathology",
+    "geophagy",
+    "geotoxicology",
+    "environmental medicine",
+    "geology minor sem 3"
+  ],
+  "esmv32": [
+    "practical connected with esmv31*",
+    "esmv32"
+  ],
+  "esse31": [
+    "geological field training",
+    "esse31"
+  ],
+  "esmj41": [
+    "petrology and economic geology",
+    "esmj41"
+  ],
+  "esmj42": [
+    "paleontology and stratigraphy",
+    "esmj42"
+  ],
+  "esmj43": [
+    "environmental geology and hydrogeology",
+    "esmj43"
+  ],
+  "esmj44": [
+    "essentials of remote sensing",
+    "esmj44"
+  ],
+  "esmj45": [
+    "practical connected with esmj41",
+    "esmj45"
+  ],
+  "esmj46": [
+    "practical connected with esmj42",
+    "esmj46"
+  ],
+  "esmj47": [
+    "practical connected with esmj43",
+    "esmj47"
+  ],
+  "esin51": [
+    "esin-51: (internship): [students can do internship after first to fourth semester during",
+    "esin51"
+  ],
+  "esmj51": [
+    "metamorphic petrology",
+    "esmj51"
+  ],
+  "esmj52": [
+    "sedimentary petrology",
+    "esmj52"
+  ],
+  "esmj53": [
+    "igneous petrology",
+    "esmj53"
+  ],
+  "esmj54": [
+    "mineralogy and crystallography",
+    "esmj54"
+  ],
+  "esmj55": [
+    "practical connected with esmj -51 and esmj -52",
+    "esmj55"
+  ],
+  "esmv51": [
+    "geoarchaeology",
+    "museology",
+    "paleoclimate",
+    "esmv51"
+  ],
+  "esmj61": [
+    "structural geology",
+    "esmj61"
+  ],
+  "esmj62": [
+    "economic geology",
+    "esmj62"
+  ],
+  "esmj63": [
+    "paleontology",
+    "esmj63"
+  ],
+  "esmj64": [
+    "stratigraphy",
+    "esmj64"
+  ],
+  "esmj65": [
+    "practical connected with esmj61 and esmj62",
+    "esmj65"
+  ],
+  "esmj66": [
+    "practical connected with esmj63 and esmj64",
+    "esmj66"
+  ],
+  "esmj67": [
+    "field geology",
+    "esmj67"
+  ],
+  "esmv61": [
+    "agriculture geology *",
+    "esmv61"
+  ],
+  "esmj71": [
+    "geomorphology and geotectonics",
+    "esmj71"
+  ],
+  "esmj710": [
+    "practical connected with esmj75",
+    "esmj710"
+  ],
+  "esmj711": [
+    "advanced geological field training",
+    "esmj711"
+  ],
+  "esmj72": [
+    "foundations of engineering geology and surveying",
+    "esmj72"
+  ],
+  "esmj73": [
+    "geochemistry and instrumentation",
+    "esmj73"
+  ],
+  "esmj74": [
+    "exploration geosciences",
+    "esmj74"
+  ],
+  "esmj75": [
+    "fuel geology",
+    "esmj75"
+  ],
+  "esmj76": [
+    "practical connected with esmj71",
+    "esmj76"
+  ],
+  "esmj77": [
+    "practical connected with esmj72",
+    "esmj77"
+  ],
+  "esmj78": [
+    "practical connected with esmj73",
+    "esmj78"
+  ],
+  "esmj79": [
+    "practical connected with esmj74",
+    "esmj79"
+  ],
+  "esmj81": [
+    "marine geology, oceanography and climate",
+    "esmj81"
+  ],
+  "esmj810": [
+    "practical connected with esmj85",
+    "esmj810"
+  ],
+  "esmj82": [
+    "georesource and mineral policy",
+    "esmj82"
+  ],
+  "esmj83": [
+    "ground water hydrology and soil geology",
+    "esmj83"
+  ],
+  "esmj84": [
+    "remote sensing and gis",
+    "esmj84"
+  ],
+  "esmj85": [
+    "basin analysis",
+    "esmj85"
+  ],
+  "esmj86": [
+    "practical connected with esmj81",
+    "esmj86"
+  ],
+  "esmj87": [
+    "practical connected with esmj82",
+    "esmj87"
+  ],
+  "esmj88": [
+    "practical connected with esmj83",
+    "esmj88"
+  ],
+  "esmj89": [
+    "practical connected with esmj84",
+    "esmj89"
+  ],
+  "hscmj11": [
+    "introduction to community science",
+    "hscmj11"
+  ],
+  "hscmn11": [
+    "introduction to community science (minor)",
+    "hscmn11"
+  ],
+  "hscmd11": [
+    "introduction to community science (mdc)",
+    "hscmd11"
+  ],
+  "hscse11": [
+    "nutrition and physical fitness",
+    "hscse11"
+  ],
+  "hscmj21": [
+    "fundamentals of nutrition and food science",
+    "hscmj21"
+  ],
+  "hscmd21": [
+    "human development across life span",
+    "hscmd21"
+  ],
+  "hscse21": [
+    "textile surface design and basic stitching",
+    "hscse21"
+  ],
+  "hscmj31": [
+    "family resource management",
+    "hscmj31"
+  ],
+  "hscmj32": [
+    "human development: theories and applications",
+    "hscmj32"
+  ],
+  "hscmv31": [
+    "basic dress designing skills",
+    "hscmv31"
+  ],
+  "hscmd31": [
+    "introduction to clothing & textiles",
+    "hscmd31"
+  ],
+  "hscse31": [
+    "computer applications",
+    "hscse31"
+  ],
+  "hscmj41": [
+    "apparel designing",
+    "hscmj41"
+  ],
+  "hscmj43": [
+    "rural development and outreach programmes",
+    "hscmj43"
+  ],
+  "hscmj45": [
+    "public health and life cycle nutrition",
+    "hscmj45"
+  ],
+  "hscmj51": [
+    "textiles and their care",
+    "hscmj51"
+  ],
+  "hscmj53": [
+    "ngo management and advocacy",
+    "hscmj53"
+  ],
+  "hscmj55": [
+    "family finance management and consumer education",
+    "hscmj55"
+  ],
+  "hscmv51": [
+    "food: processing, preservation and product development",
+    "hscmv51"
+  ],
+  "hscmj61": [
+    "contemporary issues in human development and rehabilitation",
+    "hscmj61"
+  ],
+  "hscmj63": [
+    "sustainable nutrition and food security",
+    "hscmj63"
+  ],
+  "hscmj65": [
+    "extension methods and aids",
+    "hscmj65"
+  ],
+  "hscmj67": [
+    "traditional textiles and costumes of india",
+    "hscmj67"
+  ],
+  "hscmv61": [
+    "organisational communication",
+    "hscmv61"
+  ],
+  "hscmj71": [
+    "scientific writing",
+    "hscmj71"
+  ],
+  "hscmj72": [
+    "interior designing and landscaping",
+    "hscmj72"
+  ],
+  "hscmj74": [
+    "food safety and quality analysis",
+    "hscmj74"
+  ],
+  "hscmj76": [
+    "gender issues in human development and relationships",
+    "hscmj76"
+  ],
+  "hscmj81": [
+    "applied research methodology",
+    "hscmj81"
+  ],
+  "hscmj83": [
+    "fashion designing and marketing",
+    "hscmj83"
+  ],
+  "hscmj85": [
+    "social entrepreneurship",
+    "hscmj85"
+  ],
+  "hscmj87": [
+    "diffusion and adoption of innovation",
+    "hscmj87"
+  ],
+  "matmd11": [
+    "basic mathematics-i",
+    "matmd11"
+  ],
+  "matmj11": [
+    "calculus",
+    "matmj11"
+  ],
+  "matmn11": [
+    "calculus",
+    "matmn11"
+  ],
+  "matse11": [
+    "ethics in academia and mathematical exploration",
+    "matse11"
+  ],
+  "matmd21": [
+    "basic mathematics-ii",
+    "matmd21"
+  ],
+  "matmj21": [
+    "algebra",
+    "matmj21"
+  ],
+  "matmn21": [
+    "algebra",
+    "matmn21"
+  ],
+  "matse21": [
+    "latex typesetting for beginners",
+    "matse21"
+  ],
+  "matmd31": [
+    "basic mathematics-iii",
+    "matmd31"
+  ],
+  "matmj31": [
+    "linear algebra",
+    "matmj31"
+  ],
+  "matmj32": [
+    "analysis",
+    "matmj32"
+  ],
+  "matmv31": [
+    "python for mathematical applications",
+    "matmv31"
+  ],
+  "matse31": [
+    "sage math for beginners",
+    "matse31"
+  ],
+  "matmj41": [
+    "calculus of several variables",
+    "matmj41"
+  ],
+  "matmj42": [
+    "vector and tensor analysis",
+    "matmj42"
+  ],
+  "matmj43": [
+    "differential equations",
+    "matmj43"
+  ],
+  "matmj44": [
+    "mechanics",
+    "matmj44"
+  ],
+  "matmn41": [
+    "differential equations",
+    "matmn41"
+  ],
+  "matmj51": [
+    "abstract algebra",
+    "matmj51"
+  ],
+  "matmj52": [
+    "metric spaces",
+    "matmj52"
+  ],
+  "matmj53": [
+    "analytic geometry",
+    "matmj53"
+  ],
+  "matmj54": [
+    "numerical analysis",
+    "matmj54"
+  ],
+  "matmv51": [
+    "optimization techniques",
+    "matmv51"
+  ],
+  "matmj61": [
+    "measure and integration",
+    "matmj61"
+  ],
+  "matmj610": [
+    "dynamical systems",
+    "matmj610"
+  ],
+  "matmj611": [
+    "data structures",
+    "matmj611"
+  ],
+  "matmj612": [
+    "analytical visualization",
+    "matmj612"
+  ],
+  "matmj613": [
+    "graph theory",
+    "matmj613"
+  ],
+  "matmj614": [
+    "vedic mathematics",
+    "matmj614"
+  ],
+  "matmj62": [
+    "complex analysis",
+    "matmj62"
+  ],
+  "matmj63": [
+    "differential geometry",
+    "matmj63"
+  ],
+  "matmj64": [
+    "number theory",
+    "matmj64"
+  ],
+  "matmj65": [
+    "linear programming and applications",
+    "matmj65"
+  ],
+  "matmj66": [
+    "special theory of relativity",
+    "matmj66"
+  ],
+  "matmj67": [
+    "space dynamics",
+    "matmj67"
+  ],
+  "matmj68": [
+    "discrete mathematics",
+    "matmj68"
+  ],
+  "matmj69": [
+    "mathematical modelling",
+    "matmj69"
+  ],
+  "matmv61": [
+    "formal languages and automata theory",
+    "matmv61"
+  ],
+  "matmj71": [
+    "research methodology & project",
+    "matmj71"
+  ],
+  "matmj72": [
+    "advanced algebra",
+    "matmj72"
+  ],
+  "matmj73": [
+    "functional analysis",
+    "matmj73"
+  ],
+  "matmj74": [
+    "differentiable manifolds",
+    "matmj74"
+  ],
+  "matmn71": [
+    "advanced mathematics",
+    "matmn71"
+  ],
+  "matmj81": [
+    "geometric topology",
+    "matmj81"
+  ],
+  "matmj810": [
+    "information and coding theory",
+    "matmj810"
+  ],
+  "matmj811": [
+    "algebraic geometry",
+    "matmj811"
+  ],
+  "matmj82": [
+    "fourier analysis",
+    "matmj82"
+  ],
+  "matmj83": [
+    "nonlinear programming",
+    "matmj83"
+  ],
+  "matmj84": [
+    "quadratic programming",
+    "matmj84"
+  ],
+  "matmj85": [
+    "fluid dynamics",
+    "matmj85"
+  ],
+  "matmj86": [
+    "numerical analysis",
+    "matmj86"
+  ],
+  "matmj87": [
+    "mathematical modeling",
+    "matmj87"
+  ],
+  "matmj88": [
+    "numerical solutions of partial differential equations",
+    "matmj88"
+  ],
+  "matmj89": [
+    "riemannian manifolds",
+    "matmj89"
+  ],
+  "panmj11": [
+    "foundation course for painting-i",
+    "panmj11"
+  ],
+  "panse11": [
+    "mural basics",
+    "panse11"
+  ],
+  "panmd11": [
+    "elementary sketching -i",
+    "panmd11"
+  ],
+  "panmd12": [
+    "principles of art & aesthetics-i",
+    "panmd12"
+  ],
+  "panmj21": [
+    "foundation course for painting-ii",
+    "panmj21"
+  ],
+  "panse21": [
+    "basic print making",
+    "panse21"
+  ],
+  "panmj31": [
+    "history of visual arts & design-iii",
+    "panmj31"
+  ],
+  "panmj32": [
+    "material and method-i",
+    "panmj32"
+  ],
+  "panmj33": [
+    "composition from visual world-i",
+    "panmj33"
+  ],
+  "panmj34": [
+    "drawing",
+    "panmj34"
+  ],
+  "panmv31": [
+    "interior design with mural",
+    "panmv31"
+  ],
+  "panmj41": [
+    "history of visual arts & design-iv",
+    "panmj41"
+  ],
+  "panmj42": [
+    "material and method-ii",
+    "panmj42"
+  ],
+  "panmj43": [
+    "composition from visual world-ii",
+    "panmj43"
+  ],
+  "panmj44": [
+    "still life",
+    "panmj44"
+  ],
+  "panmj45": [
+    "tempera mural",
+    "panmj45"
+  ],
+  "panmj51": [
+    "history of visual arts & design-v",
+    "panmj51"
+  ],
+  "panmj53": [
+    "composition in contemporary style",
+    "panmj53"
+  ],
+  "panmj54": [
+    "portrait study-i",
+    "panmj54"
+  ],
+  "panmj55": [
+    "fresco secco mural",
+    "panmj55"
+  ],
+  "panmv51": [
+    "outdoor/landscape study-i",
+    "panmv51"
+  ],
+  "panmj61": [
+    "history of visual arts & design-vi",
+    "panmj61"
+  ],
+  "panmj63": [
+    "composition in traditional style",
+    "panmj63"
+  ],
+  "panmj64": [
+    "outdoor/landscape study-ii",
+    "panmj64"
+  ],
+  "panmj65": [
+    "fresco buono mural",
+    "panmj65"
+  ],
+  "panmj71": [
+    "history of visual arts & design-vii",
+    "panmj71"
+  ],
+  "panmj73": [
+    "creative composition-i",
+    "panmj73"
+  ],
+  "panmj74": [
+    "life study",
+    "panmj74"
+  ],
+  "panmj81": [
+    "history of visual arts & design-viii",
+    "panmj81"
+  ],
+  "panmj83": [
+    "creative composition-ii",
+    "panmj83"
+  ],
+  "phymd11": [
+    "physics in everyday life (max. intake 100)",
+    "phymd11"
+  ],
+  "phymj11": [
+    "mechanics & general properties of matter",
+    "phymj11"
+  ],
+  "phymj12": [
+    "physics laboratory 1",
+    "phymj12"
+  ],
+  "physe11": [
+    "mathematical problem solving skills (max. intake 100)",
+    "physe11"
+  ],
+  "phymd21": [
+    "indian contributions in physical sciences: ancient to modern (max. intake 100)",
+    "phymd21"
+  ],
+  "phymj21": [
+    "thermal physics",
+    "phymj21"
+  ],
+  "phymj22": [
+    "physics laboratory 2",
+    "phymj22"
+  ],
+  "physe21": [
+    "energy conversion and storage for sustainable development (max. intake 50)",
+    "physe21"
+  ],
+  "physe22": [
+    "skill course laboratory 1",
+    "physe22"
+  ],
+  "phymd31": [
+    "historical developments of physical science (max. intake 100)",
+    "phymd31"
+  ],
+  "phymj31": [
+    "wave & wave optics",
+    "phymj31"
+  ],
+  "phymj32": [
+    "physics of semiconductors and devices",
+    "phymj32"
+  ],
+  "phymj33": [
+    "physics laboratory 3",
+    "phymj33"
+  ],
+  "phymn31": [
+    "applied electronics and fiber optics*",
+    "phymn31"
+  ],
+  "phymv32": [
+    "minor vocational laboratory 1",
+    "phymv32"
+  ],
+  "physe31": [
+    "computational physics: programming and data analysis (max. intake",
+    "physe31"
+  ],
+  "physe32": [
+    "skill course laboratory 2",
+    "physe32"
+  ],
+  "phymj41": [
+    "electromagnetic theory & special theory of relativity",
+    "phymj41"
+  ],
+  "phymj42": [
+    "mathematical physics-i",
+    "phymj42"
+  ],
+  "phymj43": [
+    "computational physics",
+    "phymj43"
+  ],
+  "phymj44": [
+    "physics laboratory 4",
+    "phymj44"
+  ],
+  "phymj45": [
+    "computer laboratory",
+    "phymj45"
+  ],
+  "phyin51": [
+    "(internship): [students can do internship after first to fourth semester during summer vacation]",
+    "phyin51"
+  ],
+  "phymj51": [
+    "quantum mechanics-i",
+    "phymj51",
+    "quantum mechanics",
+    "physics sem 5"
+  ],
+  "phymj52": [
+    "classical mechanics-i",
+    "classical mechanics",
+    "phymj52",
+    "physics sem 5"
+  ],
+  "phymj53": [
+    "statistical mechanics-i",
+    "statistical mechanics",
+    "phymj53",
+    "physics sem 5"
+  ],
+  "phymj54": [
+    "physics laboratory 5",
+    "phymj54"
+  ],
+  "phymv51": [
+    "hands-on training on tooling, welding, electronics, instrumentation, and machine shop.*",
+    "phymv51"
+  ],
+  "phymv52": [
+    "minor vocational laboratory",
+    "phymv52"
+  ],
+  "phymj61": [
+    "electronic circuits and analysis",
+    "phymj61"
+  ],
+  "phymj62": [
+    "solid state physics",
+    "phymj62"
+  ],
+  "phymj63": [
+    "atomic, molecular and laser physics",
+    "phymj63"
+  ],
+  "phymj64": [
+    "nuclear & particle physics",
+    "phymj64"
+  ],
+  "phymj65": [
+    "soft matter physics",
+    "phymj65"
+  ],
+  "phymj66": [
+    "space physics",
+    "phymj66"
+  ],
+  "phymj67": [
+    "physics laboratory 6",
+    "phymj67"
+  ],
+  "phymv61": [
+    "artificial intelligence and machine learning*",
+    "phymv61"
+  ],
+  "phymj71": [
+    "classical mechanics-ii",
+    "phymj71"
+  ],
+  "phymj710": [
+    "physics laboratory-b",
+    "phymj710"
+  ],
+  "phymj711": [
+    "physics laboratory-c",
+    "phymj711"
+  ],
+  "phymj72": [
+    "mathematical physics-ii",
+    "phymj72"
+  ],
+  "phymj73": [
+    "quantum mechanics-ii",
+    "phymj73"
+  ],
+  "phymj74": [
+    "advanced topics in integrated circuits, digital systems, embedded architectures, and antenna",
+    "phymj74"
+  ],
+  "phymj75": [
+    "nano science and technology",
+    "phymj75"
+  ],
+  "phymj76": [
+    "advanced molecular spectroscopy",
+    "phymj76"
+  ],
+  "phymj77": [
+    "nuclear models and reactions",
+    "phymj77"
+  ],
+  "phymj78": [
+    "plasma astrophysics and physics of interstellar medium",
+    "phymj78"
+  ],
+  "phymj79": [
+    "physics laboratory- a",
+    "phymj79"
+  ],
+  "phymj81": [
+    "statistical mechanics-ii",
+    "phymj81"
+  ],
+  "phymj810": [
+    "physics laboratory-b",
+    "phymj810"
+  ],
+  "phymj811": [
+    "physics laboratory-c",
+    "phymj811"
+  ],
+  "phymj82": [
+    "electrodynamics and plasma physics",
+    "phymj82"
+  ],
+  "phymj83": [
+    "advanced topics in quantum mechanics",
+    "phymj83"
+  ],
+  "phymj84": [
+    "advanced photonics and optical communication",
+    "phymj84"
+  ],
+  "phymj85": [
+    "advanced topics in condensed matter physics",
+    "phymj85"
+  ],
+  "phymj86": [
+    "spectroscopic techniques for materials characterization",
+    "phymj86"
+  ],
+  "phymj87": [
+    "particle physics",
+    "phymj87"
+  ],
+  "phymj88": [
+    "astrophysics of stars and galaxies",
+    "phymj88"
+  ],
+  "phymj89": [
+    "physics laboratory –a",
+    "phymj89"
+  ],
+  "stamd11": [
+    "elementary statistics",
+    "stamd11"
+  ],
+  "stamd12": [
+    "practical based on stamd11",
+    "stamd12"
+  ],
+  "stamj11": [
+    "descriptive statistics",
+    "stamj11"
+  ],
+  "stamj12": [
+    "practical based on stamj11",
+    "stamj12"
+  ],
+  "stamn11": [
+    "descriptive statistics",
+    "stamn11"
+  ],
+  "stamn12": [
+    "practical based on stamn11",
+    "stamn12"
+  ],
+  "stase11": [
+    "data analysis using excel",
+    "stase11"
+  ],
+  "stase12": [
+    "practical based on stase11",
+    "stase12"
+  ],
+  "stamd21": [
+    "inferential statistics",
+    "stamd21"
+  ],
+  "stamd22": [
+    "practical based on stamd21",
+    "stamd22"
+  ],
+  "stamj21": [
+    "introduction to probability theory",
+    "stamj21"
+  ],
+  "stamj22": [
+    "practical based on stamj21",
+    "stamj22"
+  ],
+  "stamn21": [
+    "introduction to probability theory",
+    "stamn21"
+  ],
+  "stamn22": [
+    "practical based on stamn21",
+    "stamn22"
+  ],
+  "stase21": [
+    "data analysis using spss",
+    "stase21"
+  ],
+  "stase22": [
+    "practical based on stase21",
+    "stase22"
+  ],
+  "stamd31": [
+    "basics of sample surveys and design of experiment",
+    "stamd31"
+  ],
+  "stamd32": [
+    "practical based on stamd31",
+    "stamd32"
+  ],
+  "stamj31": [
+    "basics of probability distributions",
+    "stamj31"
+  ],
+  "stamj32": [
+    "sampling distributions",
+    "stamj32"
+  ],
+  "stamj33": [
+    "practical based on stamj31 & stamj32",
+    "stamj33"
+  ],
+  "stamv31": [
+    "connecting data with probability models",
+    "stamv31"
+  ],
+  "stamv32": [
+    "practical based on stamn31",
+    "stamv32"
+  ],
+  "stase31": [
+    "data analysis using r",
+    "stase31"
+  ],
+  "stase32": [
+    "practical based on stase31",
+    "stase32"
+  ],
+  "stamj41": [
+    "statistical inference i",
+    "stamj41"
+  ],
+  "stamj42": [
+    "sample surveys and design of experiment",
+    "stamj42"
+  ],
+  "stamj43": [
+    "applied statistics",
+    "stamj43"
+  ],
+  "stamj44": [
+    "practical based on stamj41,",
+    "stamj44"
+  ],
+  "stamj45": [
+    "practical based on stamj42 and stamj43",
+    "stamj45"
+  ],
+  "stamn41": [
+    "statistical inference i",
+    "stamn41"
+  ],
+  "stamn42": [
+    "practical based on stamn41",
+    "stamn42"
+  ],
+  "stain51": [
+    "internship",
+    "stain51"
+  ],
+  "stamj51": [
+    "operations research",
+    "stamj51"
+  ],
+  "stamj52": [
+    "numerical methods",
+    "stamj52"
+  ],
+  "stamj53": [
+    "statistical inference -ii",
+    "stamj53"
+  ],
+  "stamj54": [
+    "practical based on stamj51, stamj52 and stamj53",
+    "stamj54"
+  ],
+  "stamv51": [
+    "structure and visualization of data",
+    "stamv51",
+    "statistics minor sem 5",
+    "statistics practical sem 5"
+  ],
+  "stamv52": [
+    "practical based on stamv51",
+    "stamv52"
+  ],
+  "stamj61": [
+    "stochastic processes",
+    "stamj61"
+  ],
+  "stamj62": [
+    "statistical process control and reliability",
+    "stamj62"
+  ],
+  "stamj63": [
+    "econometrics and actuarial statistics",
+    "stamj63"
+  ],
+  "stamj64": [
+    "official and vital statistics",
+    "stamj64"
+  ],
+  "stamj65": [
+    "practical based on stamj61, stamj62, and stamj64",
+    "stamj65"
+  ],
+  "stamv61": [
+    "data-driven decision making",
+    "stamv61"
+  ],
+  "stamv62": [
+    "practical based on stamv61",
+    "stamv62"
+  ],
+  "stamj71": [
+    "linear models & regression analysis",
+    "stamj71"
+  ],
+  "stamj72": [
+    "measure & probability theory",
+    "stamj72"
+  ],
+  "stamj73": [
+    "survey sampling",
+    "stamj73"
+  ],
+  "stamj74": [
+    "advanced statistical inference",
+    "stamj74"
+  ],
+  "stamj75": [
+    "practical based on stamj71",
+    "stamj75"
+  ],
+  "stamj76": [
+    "practical based on stamj73 and stamj74",
+    "stamj76"
+  ],
+  "stamn71": [
+    "linear models & regression analysis",
+    "stamn71"
+  ],
+  "stamn72": [
+    "practical based on stamn71",
+    "stamn72"
+  ],
+  "stamj81": [
+    "design and analysis of experiments",
+    "stamj81"
+  ],
+  "stamj82": [
+    "multivariate analysis",
+    "stamj82"
+  ],
+  "stamj83": [
+    "bayesian inference",
+    "stamj83"
+  ],
+  "stamj84": [
+    "statistical aspects of machine learning",
+    "stamj84"
+  ],
+  "stamj85": [
+    "practical based on stamj81",
+    "stamj85"
+  ],
+  "stamj86": [
+    "practical based on stamj82, stamj83& stamj84.",
+    "stamj86"
+  ],
+  "stamn81": [
+    "design and analysis of experiments",
+    "stamn81"
+  ],
+  "stamn82": [
+    "practical based on stamn81",
+    "stamn82"
+  ],
+  "tedmj11": [
+    "foundation course for textile design-i",
+    "tedmj11"
+  ],
+  "tedse11": [
+    "apparel design-i",
+    "tedse11"
+  ],
+  "tedmd11": [
+    "art & craft design (tie & dye)-i",
+    "tedmd11"
+  ],
+  "tedmj21": [
+    "foundation course for textile design-ii",
+    "tedmj21"
+  ],
+  "tedmj31": [
+    "history of visual arts & design-iii",
+    "tedmj31"
+  ],
+  "tedmj32": [
+    "material and method-i",
+    "tedmj32"
+  ],
+  "tedmj33": [
+    "surface design for printing",
+    "tedmj33"
+  ],
+  "tedmj34": [
+    "structure design for weaving-ii",
+    "tedmj34"
+  ],
+  "tedmv31": [
+    "sustainable textile-i",
+    "tedmv31"
+  ],
+  "tedmj41": [
+    "history of visual arts & design-iv",
+    "tedmj41"
+  ],
+  "tedmj42": [
+    "material & methods-ii",
+    "tedmj42"
+  ],
+  "tedmj43": [
+    "visualization and study of indian embroidery",
+    "tedmj43"
+  ],
+  "tedmj44": [
+    "introduction of dyes and its application",
+    "tedmj44"
+  ],
+  "tedmj51": [
+    "history of visual arts & design-v",
+    "tedmj51"
+  ],
+  "tedmj53": [
+    "creative textile-i",
+    "tedmj53"
+  ],
+  "tedmj54": [
+    "visualization and study of indian traditional textile (weaving)",
+    "tedmj54"
+  ],
+  "tedmj61": [
+    "history of visual arts & design-vi",
+    "tedmj61"
+  ],
+  "tedmj63": [
+    "advanced structure design for weaving-iv",
+    "tedmj63"
+  ],
+  "tedmj64": [
+    "visualization and study of printed textile",
+    "tedmj64"
+  ],
+  "tedmj71": [
+    "history of visual arts & design-vii",
+    "tedmj71"
+  ],
+  "tedmj74": [
+    "computer-aided design (cad) & weave design",
+    "tedmj74"
+  ],
+  "tedmj81": [
+    "history of visual arts & design-viii",
+    "tedmj81"
+  ],
+  "vac01": [
+    "योग मूल्यपरक पाठ्यक्रम (yoga value-added course)",
+    "vac01"
+  ],
+  "zoomd11": [
+    "animal biology",
+    "zoomd11"
+  ],
+  "zoomj11": [
+    "animal diversity and animal form & function",
+    "zoomj11"
+  ],
+  "zoomj12": [
+    "lab. exercises based on course zoomj11",
+    "zoomj12"
+  ],
+  "zoomn11": [
+    "animal diversity and animal form & function",
+    "zoomn11"
+  ],
+  "zoomn12": [
+    "lab. exercises based on course zoomn11",
+    "zoomn12"
+  ],
+  "zoose11": [
+    "applied zoology",
+    "zoose11"
+  ],
+  "zoose12": [
+    "lab. exercises based on course zoose11",
+    "zoose12"
+  ],
+  "zoomd21": [
+    "hormones and diseases",
+    "zoomd21"
+  ],
+  "zoomj21": [
+    "fundamentals of cell biology and biochemistry",
+    "zoomj21"
+  ],
+  "zoomj22": [
+    "lab. exercises based on course zoomj21",
+    "zoomj22"
+  ],
+  "zoomn21": [
+    "fundamentals of cell biology and elementary biochemistry",
+    "zoomn21"
+  ],
+  "zoomn22": [
+    "lab. exercises based on course zoomn21",
+    "zoomn22"
+  ],
+  "zoose21": [
+    "food, preservatives and adulterants",
+    "zoose21"
+  ],
+  "zoose22": [
+    "lab. exercises based on course zoose21",
+    "zoose22"
+  ],
+  "zoomd31": [
+    "archaeozoology",
+    "zoomd31"
+  ],
+  "zoomj31": [
+    "basic genetics",
+    "zoomj31"
+  ],
+  "zoomj32": [
+    "economic zoology",
+    "zoomj32"
+  ],
+  "zoomj33": [
+    "lab. exercises based on course zoomj31 & zoomj32",
+    "zoomj33"
+  ],
+  "zoomv31": [
+    "economic zoology",
+    "zoomv31"
+  ],
+  "zoomv32": [
+    "lab. exercises based on course zoomv31",
+    "zoomv32"
+  ],
+  "zoose31": [
+    "microscopy and histology & histochemistry",
+    "zoose31"
+  ],
+  "zoose32": [
+    "lab. exercises based on course zoose31",
+    "zoose32"
+  ],
+  "zoomj41": [
+    "fundamental endocrinology",
+    "zoomj41"
+  ],
+  "zoomj42": [
+    "developmental biology",
+    "zoomj42"
+  ],
+  "zoomj43": [
+    "evolution",
+    "zoomj43"
+  ],
+  "zoomj44": [
+    "systematics and taxonomy",
+    "zoomj44"
+  ],
+  "zoomj45": [
+    "lab. exercises based on course zoomj41 & zoomj42",
+    "zoomj45"
+  ],
+  "zoomj46": [
+    "lab. exercises based on course zoomj43 & zoomj44",
+    "zoomj46"
+  ],
+  "zoomn41": [
+    "fundamental endocrinology",
+    "zoomn41"
+  ],
+  "zoomn42": [
+    "lab. exercises based on course zoomn41",
+    "zoomn42"
+  ],
+  "zooin57": [
+    "internship",
+    "zooin57"
+  ],
+  "zoomj51": [
+    "functional anatomy of non-chordates",
+    "zoomj51"
+  ],
+  "zoomj52": [
+    "animal behaviour",
+    "zoomj52"
+  ],
+  "zoomj53": [
+    "immunology",
+    "zoomj53"
+  ],
+  "zoomj54": [
+    "biology of infectious diseases",
+    "zoomj54"
+  ],
+  "zoomj55": [
+    "lab. exercises based on course zoomj51 & zoomj52",
+    "zoomj55"
+  ],
+  "zoomj56": [
+    "lab. exercises based on course zoomj53 & zoomj54",
+    "zoomj56"
+  ],
+  "zoomn51": [
+    "aquaculture",
+    "zoomn51"
+  ],
+  "zoomn52": [
+    "lab. exercises based on course zoomn51",
+    "zoomn52"
+  ],
+  "zoomv51": [
+    "aquaculture",
+    "zoomv51"
+  ],
+  "zoomv52": [
+    "lab. exercises based on course zoomv51",
+    "zoomv52"
+  ],
+  "zoomj61": [
+    "functional anatomy of chordates",
+    "zoomj61"
+  ],
+  "zoomj62": [
+    "environmental biology",
+    "zoomj62"
+  ],
+  "zoomj63": [
+    "cell biology",
+    "zoomj63"
+  ],
+  "zoomj64": [
+    "mammalian physiology",
+    "zoomj64"
+  ],
+  "zoomj65": [
+    "lab. exercises based on course zoomj61 & zoomj62",
+    "zoomj65"
+  ],
+  "zoomj66": [
+    "lab. exercises based on course zoomj63 & zoomj64",
+    "zoomj66"
+  ],
+  "zoomv61": [
+    "clinical biochemistry",
+    "zoomv61"
+  ],
+  "zoomv62": [
+    "lab. exercises based on course zoomv61",
+    "zoomv62"
+  ],
+  "zoomj71": [
+    "biochemistry and molecular biology",
+    "zoomj71"
+  ],
+  "zoomj72": [
+    "molecular genetics",
+    "zoomj72"
+  ],
+  "zoomj73": [
+    "molecular endocrinology",
+    "zoomj73"
+  ],
+  "zoomj74": [
+    "bioinformatics and biostatistics",
+    "zoomj74"
+  ],
+  "zoomj75": [
+    "lab. exercises based on course zoomj71 & zoomj72",
+    "zoomj75"
+  ],
+  "zoomj76": [
+    "lab. exercises based on course zoomj73 & zoomj74",
+    "zoomj76"
+  ],
+  "zoomn71": [
+    "structure and functions of biomolecules",
+    "zoomn71"
+  ],
+  "zoomn72": [
+    "lab. exercises based on course zoomn71",
+    "zoomn72"
+  ],
+  "zoomj81": [
+    "biotechniques",
+    "zoomj81"
+  ],
+  "zoomj82": [
+    "neurobiology",
+    "zoomj82"
+  ],
+  "zoomj83": [
+    "chronobiology",
+    "zoomj83"
+  ],
+  "zoomj84": [
+    "entomology and fish biology",
+    "zoomj84"
+  ],
+  "zoomj85": [
+    "lab. exercises based on course zoomj81",
+    "zoomj85"
+  ],
+  "zoomj86": [
+    "lab. exercises based on course zoomj82 & zoomj83",
+    "zoomj86"
+  ],
+  "zoomj87": [
+    "lab. exercises based on course zoomj84",
+    "zoomj87"
+  ],
+  "zoomn81": [
+    "biotechniques",
+    "zoomn81"
+  ],
+  "zoomn82": [
+    "lab. exercises based on course zoomn81",
+    "zoomn82"
+  ],
+  "phymv31": [
+    "applied electronics and fiber optics*",
+    "phymv31"
+  ],
+  "dhamd31": [
+    "dharmagam",
+    "dhamd31",
+    "tantra",
+    "agama"
+  ],
+  "polmd31": [
+    "development of indian constitution",
+    "polmd31"
+  ],
+  "omsmd11": [
+    "office management",
+    "secretarial practice",
+    "basic phonography",
+    "omsmd11"
+  ],
+  "aihmd31": [
+    "indian knowledge system",
+    "aihmd31"
+  ],
+  "rusmd31": [
+    "foundation course in russian language",
+    "russian",
+    "rusmd31"
+  ],
+  "esmn21": [
+    "minerals and earth material",
+    "descriptive mineralogy",
+    "esmn21"
+  ],
+  "esmn11": [
+    "elements of earth sciences",
+    "physical geology",
+    "earth's origin",
+    "esmn11",
+    "esmj11",
+    "geology minor sem 1",
+    "surya dubey"
+  ]
+}
