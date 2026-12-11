@@ -915,11 +915,15 @@
   ],
   "cscmv31": [
     "it tools and applications",
-    "cscmv31"
+    "it tools",
+    "cscmv31",
+    "cscmv-31"
   ],
   "cscse31": [
-    "python programming*",
-    "cscse31"
+    "python programming",
+    "python",
+    "cscse31",
+    "cs sec sem 3"
   ],
   "cscmj41": [
     "mathematics for computer science",
@@ -3172,5 +3176,11 @@
     "esmj11",
     "geology minor sem 1",
     "surya dubey"
+  ],
+  "engae31": [
+    "reading skills",
+    "engae31",
+    "engae-31",
+    "english aec sem 3"
   ]
 }
