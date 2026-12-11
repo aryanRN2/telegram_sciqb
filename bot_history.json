@@ -22010,15 +22010,6 @@
     "semester": 1,
     "uploaded_at": "2026-12-08 21:59:45"
   },
-  "/Users/aryanmaurya/telegram upload/some new/FieldGeolSecVS2.pdf": {
-    "name": "FieldGeolSecVS2.pdf",
-    "size": 1879896,
-    "message_id": 3748,
-    "faculty": "Optional & Additional (NEP)",
-    "department": "Skill Enhancement (SEC) > English",
-    "semester": 1,
-    "uploaded_at": "2026-12-08 21:59:50"
-  },
   "/Users/aryanmaurya/telegram upload/some new/French 3B 3rd semester  (1).pdf": {
     "name": "French 3B 3rd semester  (1).pdf",
     "size": 1057949,
@@ -23878,5 +23869,11 @@
     "size": 212924,
     "message_id": 3973,
     "uploaded_at": "2026-12-11 01:13:57"
+  },
+  "/Users/aryanmaurya/telegram upload/bot_structure_replica/01. Optional & Additional (NEP)/03. Skill Enhancement (SEC)/09. Geology/Semester 3/ESSE31_GeologicalFieldTraining_PlaneTable_PrismaticCompass_SemIII_Notes.pdf": {
+    "name": "ESSE31_GeologicalFieldTraining_PlaneTable_PrismaticCompass_SemIII_Notes.pdf",
+    "size": 1879896,
+    "message_id": 3974,
+    "uploaded_at": "2026-12-11 09:59:43"
   }
 }
