@@ -20,6 +20,7 @@ import sys
 import html
 import json
 import time
+import asyncio
 import sqlite3
 import threading
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
@@ -742,14 +743,28 @@ async def deliver_note(update: Update, note_id: int, context: ContextTypes.DEFAU
 
     chat_id = query.message.chat_id
     msg_id = row["channel_message_id"]
+    safe_title = html.escape(row['title'])
+    safe_subj = html.escape(row['subj_name'])
+    progress_msg = None
 
     try:
         try:
             await context.bot.send_chat_action(chat_id=chat_id, action=ChatAction.UPLOAD_DOCUMENT)
         except Exception:
             pass
-        safe_title = html.escape(row['title'])
-        safe_subj = html.escape(row['subj_name'])
+        try:
+            progress_msg = await query.message.reply_text(
+                f"⏳ Preparing <b>{safe_title}</b>...\n<code>[████░░░░░░] 40%</code>",
+                parse_mode="HTML",
+            )
+            await asyncio.sleep(0.2)
+            await progress_msg.edit_text(
+                f"📤 Sending <b>{safe_title}</b>...\n<code>[██████████] 100%</code>",
+                parse_mode="HTML",
+            )
+        except Exception:
+            pass
+
         file_actions = InlineKeyboardMarkup([
             [
                 InlineKeyboardButton("📚 Browse More", callback_data="explore_1"),
@@ -764,7 +779,17 @@ async def deliver_note(update: Update, note_id: int, context: ContextTypes.DEFAU
             parse_mode="HTML",
             reply_markup=file_actions,
         )
+        if progress_msg:
+            try:
+                await progress_msg.delete()
+            except Exception:
+                pass
     except Exception as e:
+        if progress_msg:
+            try:
+                await progress_msg.delete()
+            except Exception:
+                pass
         await query.message.reply_text(
             f"⚠️ Could not deliver file: {e}\nMake sure @sciqbbot is an administrator in the channel."
         )
@@ -973,14 +998,31 @@ async def perform_search(update: Update, context: ContextTypes.DEFAULT_TYPE, que
         except Exception:
             pass
         try:
+            safe_q = html.escape(query_str)
             loading_msg = await update.message.reply_text(
-                f"🔍 Searching for <b>'{html.escape(query_str)}'</b>...",
+                f"🔍 Searching for <b>'{safe_q}'</b>...\n<code>[██░░░░░░░░] 20%</code>",
                 parse_mode="HTML",
             )
         except Exception:
             loading_msg = None
 
     results = run_search_query(query_str)
+
+    if loading_msg:
+        try:
+            safe_q = html.escape(query_str)
+            await asyncio.sleep(0.18)
+            await loading_msg.edit_text(
+                f"🔍 Matching course codes &amp; notes for <b>'{safe_q}'</b>...\n<code>[███████░░░] 70%</code>",
+                parse_mode="HTML",
+            )
+            await asyncio.sleep(0.18)
+            await loading_msg.edit_text(
+                f"✅ Preparing results for <b>'{safe_q}'</b>...\n<code>[██████████] 100%</code>",
+                parse_mode="HTML",
+            )
+        except Exception:
+            pass
 
     if not results:
         msg = (
