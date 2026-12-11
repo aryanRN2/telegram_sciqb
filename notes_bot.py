@@ -34,6 +34,7 @@ from check_pdf import check_metadata_exists, check_pdf_exists
 
 
 import telegram.error
+from telegram.constants import ChatAction
 from telegram import (
     BotCommand,
     InlineKeyboardButton,
@@ -743,6 +744,10 @@ async def deliver_note(update: Update, note_id: int, context: ContextTypes.DEFAU
     msg_id = row["channel_message_id"]
 
     try:
+        try:
+            await context.bot.send_chat_action(chat_id=chat_id, action=ChatAction.UPLOAD_DOCUMENT)
+        except Exception:
+            pass
         safe_title = html.escape(row['title'])
         safe_subj = html.escape(row['subj_name'])
         file_actions = InlineKeyboardMarkup([
@@ -955,6 +960,26 @@ def run_search_query(raw_query: str):
 
 async def perform_search(update: Update, context: ContextTypes.DEFAULT_TYPE, query_str: str, page: int = 1):
     context.user_data["last_search"] = query_str
+    loading_msg = None
+
+    if update.callback_query:
+        try:
+            await update.callback_query.answer("🔍 Searching...")
+        except Exception:
+            pass
+    elif update.message:
+        try:
+            await context.bot.send_chat_action(chat_id=update.effective_chat.id, action=ChatAction.TYPING)
+        except Exception:
+            pass
+        try:
+            loading_msg = await update.message.reply_text(
+                f"🔍 Searching for <b>'{html.escape(query_str)}'</b>...",
+                parse_mode="HTML",
+            )
+        except Exception:
+            loading_msg = None
+
     results = run_search_query(query_str)
 
     if not results:
@@ -962,8 +987,16 @@ async def perform_search(update: Update, context: ContextTypes.DEFAULT_TYPE, que
             f"❌ No notes found matching **'{query_str}'**.\n\n"
             "Try another keyword or course code (e.g. `Calculus`, `matmj41`, `Physics`, `AYUVA11`)."
         )
+        empty_kb = InlineKeyboardMarkup([
+            [
+                InlineKeyboardButton("📚 Explore Content", callback_data="explore_1"),
+                InlineKeyboardButton("🏠 Home", callback_data="home"),
+            ]
+        ])
         if update.callback_query:
-            await safe_edit_message(update.callback_query, msg, parse_mode="Markdown")
+            await safe_edit_message(update.callback_query, msg, reply_markup=empty_kb, parse_mode="Markdown")
+        elif loading_msg:
+            await loading_msg.edit_text(msg, reply_markup=empty_kb, parse_mode="Markdown")
         else:
             await update.message.reply_text(msg, reply_markup=PERSISTENT_MENU, parse_mode="Markdown")
         return
@@ -1004,6 +1037,8 @@ async def perform_search(update: Update, context: ContextTypes.DEFAULT_TYPE, que
 
     if update.callback_query:
         await safe_edit_message(update.callback_query, text, reply_markup=InlineKeyboardMarkup(keyboard), parse_mode="Markdown")
+    elif loading_msg:
+        await loading_msg.edit_text(text, reply_markup=InlineKeyboardMarkup(keyboard), parse_mode="Markdown")
     else:
         await update.message.reply_text(text, reply_markup=InlineKeyboardMarkup(keyboard), parse_mode="Markdown")
 
