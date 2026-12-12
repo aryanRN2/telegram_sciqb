@@ -1214,6 +1214,13 @@ def _start_health_server(port: int):
             self.end_headers()
             self.wfile.write(body)
 
+        def do_HEAD(self):
+            body = b'{"status":"ok","bot":"@sciqbbot"}\n'
+            self.send_response(200)
+            self.send_header("Content-Type", "application/json")
+            self.send_header("Content-Length", str(len(body)))
+            self.end_headers()
+
         def log_message(self, format, *args):
             return
 
